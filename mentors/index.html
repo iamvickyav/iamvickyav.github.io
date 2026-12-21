@@ -15,7 +15,23 @@
 .join-card h2{margin:0 0 8px;color:var(--navy);font-size:1.2rem}.join-card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.6}
 @media(max-width:650px){.nav{padding:15px 17px}.navlinks{gap:12px}.navlinks a{font-size:.8rem}main{padding:36px 16px 50px}.grid{grid-template-columns:1fr;gap:14px}.mentor-card,.join-card{min-height:0;padding:20px}.photo{width:72px;height:72px;flex-basis:72px}.description{margin-top:15px}}
 footer{background:#06152f;color:#b8c9e2;padding:24px;text-align:center;font-size:.84rem}@media(max-width:800px){.grid{grid-template-columns:1fr}}@media(max-width:560px){.nav{padding:15px 17px}.navlinks{gap:12px}.navlinks a{font-size:.8rem}main{padding:36px 16px 50px}.mentor-card{grid-template-columns:76px minmax(0,1fr);padding:16px}.photo{width:66px;height:66px}.card-body{padding-left:10px}.card-body p{font-size:.86rem}}
-</style></head><body><header><nav class="nav"><a class="brand" href="/">LEARN. BUILD. GROW.</a><div class="navlinks"><a href="/">Home</a><a href="/#courses">Courses</a><a href="/mentors/" aria-current="page">Our Learning Team</a></div></nav></header><main><span class="eyebrow">The people behind the learning</span><h1>Meet the people behind your learning.</h1><p class="lead">Our mentors and learning support partners bring practical experience, encouragement and a real-world perspective to every learning journey.</p><div class="grid">
+/* Shared site navigation */
+.site-header{width:100%;background:var(--navy);color:#fff}
+.site-header .nav{width:100%;max-width:1160px;margin:0 auto;padding:16px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.site-header .brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:950;letter-spacing:.02em;white-space:nowrap}
+.site-header .brand-mark{width:38px;height:38px;flex:0 0 38px;border-radius:12px;background:var(--yellow);color:var(--navy);display:grid;place-items:center;font-size:1.05rem;letter-spacing:0}
+.site-header .nav-links{display:flex;align-items:center;justify-content:flex-end;gap:24px}
+.site-header .nav-links a{color:#e5eeff;text-decoration:none;font-size:.9rem;font-weight:750;white-space:nowrap}
+.site-header .nav-links a:hover{color:var(--yellow)}
+.site-header .nav-links .nav-cta{background:var(--yellow);color:var(--navy);padding:10px 15px;border-radius:11px}
+@media(max-width:650px){.site-header .nav{padding:13px 16px;gap:12px}.site-header .brand{font-size:.82rem;gap:8px}.site-header .brand-mark{width:34px;height:34px;flex-basis:34px}.site-header .nav-links{gap:12px}.site-header .nav-links a{font-size:.76rem}.site-header .nav-links .nav-cta{display:none}}
+@media(max-width:390px){.site-header .nav{align-items:flex-start;flex-direction:column}.site-header .nav-links{width:100%;justify-content:flex-start}}
+</style></head><body><header class="site-header">
+ <nav class="nav" aria-label="Main navigation">
+  <a class="brand" href="/"><span class="brand-mark">V</span><span>LEARN. BUILD. GROW.</span></a>
+  <div class="nav-links"><a href="/#courses">Courses</a><a href="/mentors/">Our Learning Team</a><a class="nav-cta" href="/#courses">Explore courses</a></div>
+ </nav>
+</header><main><span class="eyebrow">The people behind the learning</span><h1>Meet the people behind your learning.</h1><p class="lead">Our mentors and learning support partners bring practical experience, encouragement and a real-world perspective to every learning journey.</p><div class="grid">
 <article class="mentor-card">
  <a class="mentor-profile" href="/mentors/vicky/">
   <div class="mentor-top">
