@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091b3a">
+<meta name="description" content="Student to Software Developer — a mentor-led, hands-on journey from programming fundamentals to building and deploying a web application.">
+<title>Student to Software Developer Bridge Course | Courses</title>
+<style>
+:root{--navy:#091b3a;--blue:#2168e8;--yellow:#ffd34e;--ink:#14294a;--muted:#637694;--pale:#edf4ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f7fc;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}.wrap{max-width:1160px;margin:auto;padding:22px}.poster{overflow:hidden;border-radius:28px;background:radial-gradient(circle at 88% 8%,#dceaff 0,transparent 28%),linear-gradient(145deg,#fff,#f1f6ff);box-shadow:0 22px 65px #102d5718;border:1px solid #e1eafa}
+header{padding:27px 44px 10px;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{display:flex;align-items:center;gap:10px;color:var(--blue);font-size:.8rem;font-weight:900;letter-spacing:.1em}.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:var(--yellow);color:var(--navy);letter-spacing:0}.mentor{color:var(--muted);font-size:.82rem;font-weight:750}
+.hero{padding:45px 54px 52px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:20px}.eyebrow{display:inline-block;padding:8px 13px;border-radius:99px;background:#e7f0ff;color:var(--blue);font-size:.75rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+h1{margin:19px 0 13px;color:var(--navy);font-size:clamp(2.8rem,6vw,5.2rem);line-height:.98;letter-spacing:-.065em;font-weight:950}h1 span{color:var(--blue)}.tagline{font-size:1.25rem;font-weight:900}.tagline b{color:var(--blue)}.intro{max-width:570px;color:var(--muted);font-size:1.03rem;line-height:1.75;margin:18px 0 25px}
+.actions{display:flex;flex-wrap:wrap;gap:13px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 19px;border-radius:13px;background:var(--yellow);color:var(--navy);font-weight:900;text-decoration:none;box-shadow:0 6px 0 #e6b72f;transition:.2s}.btn:hover{transform:translateY(3px);box-shadow:0 3px 0 #e6b72f}.btn.dark{background:var(--navy);color:#fff;box-shadow:0 6px 0 #020e24}
+.art{min-height:320px;display:grid;place-items:center}.orb{width:min(100%,370px);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#dceaff,#fff);border:1px solid #d5e4fa;display:grid;place-items:center;position:relative}.screen{width:68%;height:45%;display:grid;place-items:center;background:#153968;border:9px solid #0d294f;border-bottom-width:17px;border-radius:14px 14px 7px 7px;transform:rotate(-5deg);box-shadow:0 22px 34px #0a214333;color:#b9d6ff;font-size:3.8rem;font-weight:950;position:relative}.screen:after{content:"";position:absolute;width:118%;height:11px;bottom:-27px;left:-9%;border-radius:0 0 16px 16px;background:linear-gradient(90deg,#9db2d0,#edf3fb,#9db2d0)}.float{position:absolute;width:59px;height:59px;display:grid;place-items:center;border-radius:18px;background:white;box-shadow:0 10px 25px #10294a20;font-size:1.7rem}.f1{top:8%;left:3%}.f2{top:15%;right:1%}.f3{bottom:7%;left:9%}
+section.content{padding:0 46px 40px}.section-title{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:17px}.section-title h2{margin:0;font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.04em;color:var(--navy)}.section-title p{margin:0;color:var(--muted);font-size:.9rem}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.card{min-height:175px;padding:20px 17px;border:1px solid #dce7f7;border-radius:19px;background:#ffffffd9}.ico{font-size:1.8rem;margin-bottom:13px}.card h3{font-size:1rem;margin:0 0 8px;color:var(--navy)}.card p{font-size:.87rem;line-height:1.55;color:var(--muted);margin:0}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.pill{background:#e7f0ff;color:#174b96;border-radius:99px;padding:8px 12px;font-size:.8rem;font-weight:850}
+.journey{margin:0 46px 38px;padding:26px 29px;border-radius:21px;background:var(--navy);color:#fff;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:22px}.journey h2{font-size:1.45rem;margin:0 0 8px;letter-spacing:-.03em}.journey p{color:#c5d5ee;line-height:1.6;margin:0}.steps{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:center}.step{flex:1}.step strong{display:block;color:var(--yellow);font-size:.95rem}.step small{display:block;color:#d3e0f4;margin-top:5px;font-size:.76rem}.arrow{color:#82adf5;font-weight:900}
+.outcome{margin:0 46px 40px;padding:24px 29px;border:1px solid #ffe39a;border-radius:21px;background:linear-gradient(100deg,#fff3c8,#fffaf0);display:flex;align-items:center;justify-content:space-between;gap:20px}.outcome h2{margin:0 0 7px;font-size:1.35rem;color:var(--navy)}.outcome p{margin:0;color:#5c5130;line-height:1.6}.trophy{font-size:2.6rem}
+footer{padding:29px 46px;background:#06152f;color:white;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}footer h2{font-size:1.2rem;margin:0 0 5px}footer p{font-size:.88rem;color:#b8c9e2;margin:0}.links{display:flex;gap:17px;flex-wrap:wrap}.links a{font-size:.87rem;font-weight:750;color:#e5eeff;text-decoration:none}.links a:hover{color:var(--yellow)}.soon{width:100%;font-size:.75rem;color:#8298b8;margin-top:2px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding:32px}.art{min-height:270px}.orb{width:270px}section.content{padding:0 28px 30px}.cards{grid-template-columns:repeat(2,1fr)}.journey,.outcome{margin-left:28px;margin-right:28px}.journey{grid-template-columns:1fr}footer{padding:28px}}
+@media(max-width:520px){.wrap{padding:8px}.poster{border-radius:21px}header{padding:19px 19px 4px}.mentor{font-size:.68rem;text-align:right}.hero{padding:27px 21px 28px}h1{font-size:clamp(2.65rem,14vw,4rem)}.intro{font-size:.95rem}.art{min-height:225px}.orb{width:220px}.float{width:49px;height:49px;border-radius:14px;font-size:1.4rem}section.content{padding:0 17px 24px}.section-title{display:block}.section-title p{margin-top:6px}.cards{gap:9px}.card{padding:15px 12px;min-height:165px}.card h3{font-size:.91rem}.card p{font-size:.8rem}.journey{margin:0 17px 23px;padding:21px 17px}.steps{flex-wrap:wrap}.step{min-width:27%}.arrow{display:none}.outcome{margin:0 17px 24px;padding:19px}.trophy{display:none}footer{padding:23px 19px}.links{gap:13px}}
+
+.profile{margin:0 46px 38px;padding:27px 29px;border:1px solid #dce7f7;border-radius:22px;background:#fff;display:grid;grid-template-columns:190px 1fr;gap:27px;align-items:center}.profile-photo{width:190px;height:190px;object-fit:cover;border-radius:22px;box-shadow:0 12px 28px #10294a20}.profile-kicker{color:var(--blue);font-size:.73rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.profile h2{margin:7px 0 10px;color:var(--navy);font-size:1.65rem;letter-spacing:-.04em}.profile p{margin:0;color:var(--muted);font-size:.94rem;line-height:1.75}.profile .belief{margin-top:11px;color:var(--ink);font-weight:800}@media(max-width:850px){.profile{margin-left:28px;margin-right:28px}}@media(max-width:520px){.profile{margin:0 17px 23px;padding:20px 17px;grid-template-columns:1fr;text-align:center;gap:17px}.profile-photo{width:145px;height:145px;margin:auto}.profile h2{font-size:1.4rem}}
+
+.profile-social{display:flex;align-items:center;gap:11px;margin-top:17px}.profile-social a{width:39px;height:39px;display:grid;place-items:center;border:1px solid #dce7f7;border-radius:12px;color:var(--navy);background:#f5f8fd;transition:transform .18s ease,background .18s ease,color .18s ease}.profile-social a:hover{transform:translateY(-2px);background:var(--navy);color:#fff}.profile-social svg{width:19px;height:19px;fill:currentColor}.profile-social a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+.audience{padding:0 46px 38px}.audience-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.audience-item{display:flex;gap:13px;align-items:flex-start;padding:17px 18px;border:1px solid #dce7f7;border-radius:17px;background:#ffffffd9}.audience-icon{flex:0 0 38px;width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#e7f0ff;font-size:1.15rem}.audience-item h3{margin:1px 0 5px;color:var(--navy);font-size:.96rem}.audience-item p{margin:0;color:var(--muted);font-size:.85rem;line-height:1.55}.audience-note{margin:13px 0 0;color:var(--muted);font-size:.82rem;line-height:1.55}@media(max-width:850px){.audience{padding:0 28px 30px}}@media(max-width:520px){.audience{padding:0 17px 24px}.audience-grid{grid-template-columns:1fr}.audience-item{padding:15px}}
+
+/* Programme suitability: compact, editorial layout */
+.audience{margin:0 46px 36px;padding:24px 27px;border:1px solid #dce7f7;border-radius:21px;background:linear-gradient(110deg,#f4f8ff,#fff)}
+.audience-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:19px}
+.audience-heading h2{margin:6px 0 0;color:var(--navy);font-size:1.55rem;letter-spacing:-.04em}
+.audience-heading>p{max-width:440px;margin:0;color:var(--muted);font-size:.9rem;line-height:1.6}
+.audience-points{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.audience-points>div{display:flex;align-items:center;gap:11px;padding:13px 14px;background:#fff;border:1px solid #e3ebf7;border-radius:14px}
+.audience-points span{color:var(--blue);font-size:.75rem;font-weight:950;letter-spacing:.05em}
+.audience-points strong{color:var(--ink);font-size:.87rem;line-height:1.4}
+.register-btn{border:0;cursor:pointer;font:inherit}
+footer .footer-copy{max-width:650px}
+footer .footer-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+footer .footer-actions .btn{white-space:nowrap}
+footer .footer-actions .soon{width:auto;margin:0}
+dialog{width:min(680px,calc(100% - 28px));max-height:min(86vh,820px);padding:0;border:1px solid #dce7f7;border-radius:22px;background:#fff;color:var(--ink);box-shadow:0 28px 90px #06152f55}
+dialog::backdrop{background:#06152fb8;backdrop-filter:blur(4px)}
+.modal-head{padding:25px 28px 19px;background:linear-gradient(120deg,#eff5ff,#fff);border-bottom:1px solid #e4ebf6;display:flex;justify-content:space-between;gap:18px;align-items:flex-start}
+.modal-kicker{color:var(--blue);font-size:.72rem;font-weight:950;letter-spacing:.12em;text-transform:uppercase}
+.modal-head h2{margin:6px 0 5px;color:var(--navy);font-size:1.55rem;letter-spacing:-.04em}
+.modal-head p{margin:0;color:var(--muted);font-size:.88rem;line-height:1.5}
+.modal-close{width:36px;height:36px;flex:0 0 36px;border:1px solid #dce7f7;border-radius:11px;background:#fff;color:var(--navy);font-size:1.25rem;cursor:pointer}
+.modal-body{padding:23px 28px 27px;overflow:auto}
+.modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px 22px}
+.modal-group h3{margin:0 0 8px;color:var(--navy);font-size:.93rem}
+.modal-group ul{margin:0;padding-left:18px;color:var(--muted);font-size:.85rem;line-height:1.7}
+.modal-group li+li{margin-top:3px}
+.modal-callout{margin-top:19px;padding:14px 16px;border-radius:14px;background:#fff7dc;border:1px solid #f7e4a6;color:#554820;font-size:.86rem;line-height:1.55}
+.modal-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:19px;padding-top:17px;border-top:1px solid #e7edf6}
+.modal-foot p{margin:0;color:var(--muted);font-size:.8rem;line-height:1.45}
+@media(max-width:850px){.audience{margin:0 28px 30px}.audience-heading{display:block}.audience-heading>p{margin-top:8px}}
+@media(max-width:600px){.audience{margin:0 17px 24px;padding:19px 16px}.audience-heading h2{font-size:1.35rem}.audience-points{grid-template-columns:1fr;gap:8px}.audience-points>div{padding:11px 12px}.modal-head{padding:21px 19px 16px}.modal-body{padding:19px}.modal-grid{grid-template-columns:1fr;gap:17px}.modal-foot{align-items:flex-start;flex-direction:column}footer .footer-actions{width:100%}footer .footer-actions .btn{flex:1}}
+
+/* Compact course information */
+.course-info{margin:0 46px 38px;display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.course-info-card{padding:20px 23px;border:1px solid #dce7f7;border-radius:18px;background:#fff}
+.course-info-label{color:var(--blue);font-size:.7rem;font-weight:950;letter-spacing:.12em}
+.course-info-card h2{margin:7px 0 5px;color:var(--navy);font-size:1.35rem;letter-spacing:-.035em}
+.course-info-card p{margin:0;color:var(--muted);font-size:.85rem;line-height:1.55}
+.audience-heading{display:block;margin-bottom:16px}
+.audience-points>div{justify-content:center;min-height:62px}
+.audience-points strong{font-size:.9rem}
+@media(max-width:850px){.course-info{margin-left:28px;margin-right:28px}}
+@media(max-width:600px){.course-info{margin:0 17px 24px;grid-template-columns:1fr;gap:9px}.course-info-card{padding:17px 18px}.audience-points>div{justify-content:flex-start}}
+
+
+.modal-group li.important-note{color:var(--ink);font-weight:750;list-style:none;position:relative;padding-left:2px}
+.modal-group li.important-note::before{content:"★";position:absolute;left:-18px;top:0;color:#c62828;font-size:.82em}
+</style>
+</head>
+<body>
+<main class="wrap"><article class="poster">
+<header><div class="brand"><a href="/" style="color:inherit;text-decoration:none">← ALL COURSES</a><span aria-hidden="true"> · </span><span class="mark">S2S</span> A LEARNING JOURNEY</div><div class="mentor">MENTOR-LED • HANDS-ON LEARNING</div></header>
+<div class="hero">
+<div><span class="eyebrow">Your first step into tech</span><h1>Student to<br><span>Software Developer</span></h1><div class="tagline">Learn <b>•</b> Build <b>•</b> Grow</div>
+<p class="intro">A guided, practical journey to understand how software is built — from programming fundamentals to creating and deploying a working web application.</p>
+<div class="actions"><a class="btn" href="#learning">Explore the journey ↗</a><button class="btn dark register-btn" type="button" data-open-registration>Register</button></div></div>
+<div class="art" aria-label="Software development illustration"><div class="orb"><div class="screen">&lt;/&gt;</div><div class="float f1">💡</div><div class="float f2">🤖</div><div class="float f3">🚀</div></div></div>
+</div>
+<section class="content" id="learning"><div class="section-title"><h2>What you’ll learn</h2><p>Four building blocks. One real project.</p></div>
+<div class="cards">
+<article class="card"><div class="ico">⌨️</div><h3>Programming Basics</h3><p>Understand code, core concepts and how to solve problems step by step.</p></article>
+<article class="card"><div class="ico">🗄️</div><h3>Working with Data</h3><p>Learn how applications store, retrieve and use information with databases and SQL.</p></article>
+<article class="card"><div class="ico">🌐</div><h3>Build Web Applications</h3><p>Connect frontend, backend and APIs to create a useful application.</p></article>
+<article class="card"><div class="ico">✨</div><h3>Modern Development with AI</h3><p>Use Git, GitHub and GitHub Copilot to work smarter — while understanding the code.</p></article>
+</div>
+<div class="stack" aria-label="Technologies"><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">React</span><span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">SQL</span><span class="pill">PostgreSQL</span><span class="pill">Git &amp; GitHub</span><span class="pill">GitHub Copilot</span></div>
+</section>
+
+<section class="audience" id="who-should-join">
+<div class="audience-heading"><h2>Who this program is suited for</h2></div>
+<div class="audience-points">
+<div><strong>Currently pursuing a degree</strong></div>
+<div><strong>Curious about real-world software</strong></div>
+<div><strong>Want to build, experiment and learn</strong></div>
+</div>
+</section>
+
+<section class="course-info" aria-label="Course fee and schedule">
+<article class="course-info-card"><div class="course-info-label">COURSE FEE</div><h2>Free</h2><p>Volunteer-led. Optional contributions go directly to selected NGOs.</p></article>
+<article class="course-info-card"><div class="course-info-label">SCHEDULE</div><h2>26 Dec 2026</h2><p>Kick-off planned; sessions mostly on weekends. Expected to wrap up by January 2027.</p></article>
+</section>
+
+<section class="profile" id="mentor"><img class="profile-photo" src="https://raw.githubusercontent.com/iamvickyav/student-to-software-developer/main/assets/1789501562499.jpg" alt="Vicky, S2S mentor"><div><div class="profile-kicker">Meet your mentor</div><h2>Hi, I’m Vicky.</h2><p>I’m a software engineering professional with <strong>12 years of experience building software</strong> across technologies and domains. I’ve spent my career learning, solving real-world engineering problems, and growing with the ever-changing world of technology.</p><p class="belief">I believe the best way to learn is to teach.</p><p>That’s why this journey is hands-on and practical. I’ll share what I’ve learned, explain the thinking behind the code, and help you turn concepts into something real. The goal isn’t just to learn a technology — it’s to develop the confidence to keep learning and build things on your own.</p><nav class="profile-social" aria-label="Connect with Vicky"><a href="https://github.com/iamvickyav" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3.01 0 4.3-2.61 5.24-5.1 5.52.4.35.76 1.03.76 2.08v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/></svg></a><a href="https://www.linkedin.com/in/iamvickyav/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM8.1 18.9H5.15V9.4H8.1v9.5ZM6.62 8.1a1.71 1.71 0 1 1 .02-3.42 1.71 1.71 0 0 1-.02 3.42Zm12.28 10.8h-2.94v-4.62c0-1.1-.02-2.51-1.53-2.51-1.53 0-1.77 1.2-1.77 2.43v4.7H9.72V9.4h2.82v1.3h.04c.39-.74 1.35-1.52 2.78-1.52 2.98 0 3.54 1.96 3.54 4.51v5.21Z"/></svg></a><a href="mailto:vigneshwaran.arumugam@zohomail.in" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm9 7.2L20.4 7H3.6l8.4 5.2Zm0 2.35L3 8.95V17h18V8.95l-9 5.6Z"/></svg></a></nav></div></section>
+<section class="journey"><div><h2>From fundamentals to a live project.</h2><p>Learn the pieces, understand how they fit together, and apply them by building something of your own.</p></div><div class="steps"><div class="step"><strong>01 · Learn</strong><small>Build the foundation</small></div><div class="arrow">→</div><div class="step"><strong>02 · Build</strong><small>Create an application</small></div><div class="arrow">→</div><div class="step"><strong>03 · Deploy</strong><small>Put it on the web</small></div></div></section>
+<section class="outcome"><div><h2>What will you walk away with?</h2><p>The confidence and practical experience to <strong>build, deploy and share your own working project</strong> — plus a foundation to keep growing as a developer.</p></div><div class="trophy" aria-hidden="true">🏆</div></section>
+<footer><div class="footer-copy"><h2>Ready to start your S2S journey?</h2><p>Check the eligibility and expectations before registering.</p></div><div class="footer-actions"><button class="btn register-btn" type="button" data-open-registration>Register</button><div class="soon">Registration form details will be shared soon.</div></div></footer>
+<dialog id="registration-details" aria-labelledby="registration-title">
+<div class="modal-head"><div><div class="modal-kicker">Before you register</div><h2 id="registration-title">A few things to know</h2><p>S2S is a small, live, hands-on bridge course. Please check the fit and expectations.</p></div><button class="modal-close" type="button" data-close-registration aria-label="Close">×</button></div>
+<div class="modal-body">
+<div class="modal-grid">
+<section class="modal-group"><h3>Who is eligible?</h3><ul><li>BE/B.Tech (CSE, IT or ECE): 2nd, 3rd or 4th year</li><li>BCA: 2nd or 3rd year</li><li>MCA students</li></ul></section>
+<section class="modal-group"><h3>What you should know</h3><ul><li class="important-note">You should already be comfortable writing basic code in at least one programming language.</li><li>You don't need advanced expertise; familiarity with Python is an advantage.</li></ul></section>
+<section class="modal-group"><h3>What you need</h3><ul><li>A laptop to practise and try things during the course.</li><li>A reliable internet connection for live online sessions.</li></ul></section>
+<section class="modal-group"><h3>Course format</h3><ul><li>Live online sessions, preferably over Zoho Meeting or Google Meet.</li><li>Sessions will be around 1.5–2 hours, mostly on Saturdays and Sundays.</li><li>Teaching language: English.</li></ul></section>
+<section class="modal-group"><h3>Schedule and seats</h3><ul><li>Kick-off planned for 26 December 2026.</li><li>Expected to wrap up before the end of January 2027.</li><li class="important-note">Limited to 15 seats in each batch.</li></ul></section>
+<section class="modal-group"><h3>Course fee</h3><ul><li class="important-note">The programme is completely free. Mentors volunteer their time and do not receive any monetary compensation.</li><li>Anyone wishing to contribute may donate directly to selected NGOs; details will be shared later.</li></ul></section>
+</div>
+<div class="modal-callout"><strong>Selection note:</strong> At least one-third of the seats will be reserved for students studying at colleges in non-metro locations. Please be prepared to attend the sessions and spend time practising between them.</div>
+<div class="modal-foot"><p>Registration form link will be announced soon. Reviewing these expectations first will help you decide whether this course is right for you.</p><button class="btn dark register-btn" type="button" data-close-registration>Got it</button></div>
+</div></dialog>
+<script>
+(()=>{const dialog=document.getElementById('registration-details');if(!dialog)return;document.querySelectorAll('[data-open-registration]').forEach(button=>button.addEventListener('click',()=>dialog.showModal()));document.querySelectorAll('[data-close-registration]').forEach(button=>button.addEventListener('click',()=>dialog.close()));dialog.addEventListener('click',event=>{if(event.target===dialog)dialog.close()})})();
+</script>
+</article></main>
+</body></html>
