@@ -111,6 +111,16 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:5
 @media(max-width:390px){.site-header .nav{align-items:flex-start;flex-direction:column}.site-header .nav-links{width:100%;justify-content:flex-start}}
 .site-header .brand-logo{width:38px;height:38px;flex:0 0 38px;object-fit:contain;display:block}
 @media(max-width:650px){.site-header .brand-logo{width:34px;height:34px;flex-basis:34px}}
+
+/* Mobile navigation: clear, right-aligned link layout */
+@media(max-width:650px){
+ .site-header .nav{flex-direction:column;align-items:stretch;gap:12px;padding:13px 16px}
+ .site-header .brand{align-self:flex-start}
+ .site-header .nav-links{width:100%;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:7px 8px}
+ .site-header .nav-links a{display:inline-flex;align-items:center;min-height:34px;padding:7px 10px;border:1px solid #ffffff35;border-radius:8px;background:#ffffff0d;color:#fff;font-size:.78rem;text-decoration:underline;text-decoration-color:#91b5ed;text-underline-offset:3px;white-space:normal;text-align:right}
+ .site-header .nav-links a[aria-current="page"]{border-color:var(--yellow);background:#ffd34e1c;color:var(--yellow);text-decoration-color:var(--yellow)}
+ .site-header .nav-links .nav-cta{display:none}
+}
 </style>
 </head>
 <body>
