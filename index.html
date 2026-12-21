@@ -34,6 +34,13 @@ main{max-width:1160px;margin:auto;padding:28px 24px 64px}
 .eyebrow{display:inline-block;padding:8px 13px;border-radius:99px;background:#e7f0ff;color:var(--blue);font-size:.73rem;font-weight:950;letter-spacing:.11em;text-transform:uppercase}
 h1{margin:19px 0 15px;color:var(--navy);font-size:clamp(3.25rem,5.7vw,5.1rem);line-height:1.02;letter-spacing:-.065em;font-weight:950}
 h1 span{color:var(--blue)}
+.hero-title-row{display:flex;align-items:center;gap:18px;margin:19px 0 15px}
+.hero-title-row h1{margin:0}
+.hero-title-logo{width:clamp(62px,8vw,94px);height:clamp(62px,8vw,94px);object-fit:contain;flex:0 0 auto}
+.quote-panel{margin:28px 0 0;padding:25px 32px;border-left:5px solid var(--yellow);border-radius:16px;background:var(--navy);color:#fff;box-shadow:0 12px 30px #102d5712}
+.quote-panel blockquote{margin:0;font-size:clamp(1.1rem,2vw,1.45rem);line-height:1.55;font-weight:750;letter-spacing:-.02em}
+.quote-panel cite{display:block;margin-top:10px;color:#ffd34e;font-size:.9rem;font-style:normal;font-weight:800}
+@media(max-width:600px){.hero-title-row{gap:12px;margin:16px 0 14px}.hero-title-logo{width:58px;height:58px}.quote-panel{margin:20px 4px 0;padding:21px 22px}}
 .hero-copy>p{max-width:570px;color:var(--muted);font-size:1.08rem;line-height:1.75;margin:0 0 25px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 19px;border-radius:13px;background:var(--yellow);color:var(--navy);font-weight:900;text-decoration:none;box-shadow:0 5px 0 #e6b72f;transition:transform .18s,box-shadow .18s}
@@ -117,12 +124,13 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:5
  <section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
    <span class="eyebrow">Practical learning. Real outcomes.</span>
-   <h1 id="hero-title">Learn.<br><span>Build.</span> Grow.</h1>
+   <div class="hero-title-row"><img class="hero-title-logo" src="/logo.png" alt=""><h1 id="hero-title">Learn.<br><span>Build.</span> Grow.</h1></div>
    
-   <div class="hero-actions"><a class="btn" href="/courses/">Explore courses ↓</a><a class="btn secondary" href="#about">About this initiative</a></div>
+   <div class="hero-actions"><a class="btn" href="/courses/">Explore courses</a><a class="btn secondary" href="#about">About this initiative</a></div>
   </div>
   <div class="hero-art" aria-hidden="true"><div class="orb"><div class="code-window"><span>01</span> &lt;learn/&gt;<br><span>02</span> &lt;build/&gt;<br><span>03</span> &lt;grow/&gt;</div><div class="float f1">💡</div><div class="float f2">⌨️</div><div class="float f3">🚀</div></div></div>
  </section>
+ <aside class="quote-panel" aria-label="Inspirational quote"><blockquote>“Arise, awake, and stop not till the goal is reached.”</blockquote><cite>— Swami Vivekananda</cite></aside>
  <section class="about" id="about" aria-labelledby="about-title">
   <div><h2 id="about-title">Learning should lead to building.</h2><p>This is a space for practical, experience-led learning — helping students and aspiring developers understand not just what to learn, but how to put that knowledge to use.</p></div>
   <div class="about-note">The focus is simple: build strong foundations, learn by doing, ask questions, make mistakes, and grow through real projects.</div>
