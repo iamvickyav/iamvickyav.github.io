@@ -34,13 +34,13 @@ main{max-width:1160px;margin:auto;padding:28px 24px 64px}
 .eyebrow{display:inline-block;padding:8px 13px;border-radius:99px;background:#e7f0ff;color:var(--blue);font-size:.73rem;font-weight:950;letter-spacing:.11em;text-transform:uppercase}
 h1{margin:19px 0 15px;color:var(--navy);font-size:clamp(3.25rem,5.7vw,5.1rem);line-height:1.02;letter-spacing:-.065em;font-weight:950}
 h1 span{color:var(--blue)}
-.hero-title-row{display:flex;align-items:center;gap:18px;margin:19px 0 15px}
+.hero-title-row{display:flex;align-items:flex-start;gap:16px;margin:19px 0 15px}
 .hero-title-row h1{margin:0}
-.hero-title-logo{width:clamp(62px,8vw,94px);height:clamp(62px,8vw,94px);object-fit:contain;flex:0 0 auto}
+.hero-title-logo{width:clamp(56px,6vw,72px);height:clamp(56px,6vw,72px);object-fit:contain;flex:0 0 auto;margin-top:9px}
 .quote-panel{margin:28px 0 0;padding:25px 32px;border-left:5px solid var(--yellow);border-radius:16px;background:var(--navy);color:#fff;box-shadow:0 12px 30px #102d5712}
-.quote-panel blockquote{margin:0;font-size:clamp(1.1rem,2vw,1.45rem);line-height:1.55;font-weight:750;letter-spacing:-.02em}
+.quote-panel blockquote{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.1rem,2vw,1.45rem);font-style:italic;font-weight:400;line-height:1.65;letter-spacing:0}
 .quote-panel cite{display:block;margin-top:10px;color:#ffd34e;font-size:.9rem;font-style:normal;font-weight:800}
-@media(max-width:600px){.hero-title-row{gap:12px;margin:16px 0 14px}.hero-title-logo{width:58px;height:58px}.quote-panel{margin:20px 4px 0;padding:21px 22px}}
+@media(max-width:600px){.hero-title-row{gap:10px;margin:16px 0 14px}.hero-title-logo{width:44px;height:44px;margin-top:5px}.quote-panel{margin:20px 4px 0;padding:21px 22px}}
 .hero-copy>p{max-width:570px;color:var(--muted);font-size:1.08rem;line-height:1.75;margin:0 0 25px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 19px;border-radius:13px;background:var(--yellow);color:var(--navy);font-weight:900;text-decoration:none;box-shadow:0 5px 0 #e6b72f;transition:transform .18s,box-shadow .18s}
@@ -98,7 +98,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:5
  .footer-inner{padding:23px 18px}.social{gap:14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-art{min-width:0}} @media(max-width:600px){.code-window{min-width:180px;width:67%;font-size:1.15rem;padding:18px 14px}.float{width:43px;height:43px}.f1{left:0}.f2{right:0}.f3{left:2%}}/* Shared site navigation */
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero-art{min-width:0}} @media(max-width:600px){.code-window{min-width:0;width:65%;font-size:.92rem;padding:13px 10px;line-height:1.8;transform:rotate(-3deg)}.float{width:38px;height:38px;font-size:1.15rem}.f1{top:2%;left:2%}.f2{top:2%;right:2%}.f3{bottom:2%;left:2%}}/* Shared site navigation */
 .site-header{width:100%;background:var(--navy);color:#fff}
 .site-header .nav{width:100%;max-width:1160px;margin:0 auto;padding:16px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .site-header .brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:950;letter-spacing:.02em;white-space:nowrap}
@@ -130,7 +130,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:5
   </div>
   <div class="hero-art" aria-hidden="true"><div class="orb"><div class="code-window"><span>01</span> &lt;learn/&gt;<br><span>02</span> &lt;build/&gt;<br><span>03</span> &lt;grow/&gt;</div><div class="float f1">💡</div><div class="float f2">⌨️</div><div class="float f3">🚀</div></div></div>
  </section>
- <aside class="quote-panel" aria-label="Inspirational quote"><blockquote>“Learn through humble inquiry, sincere questioning and service.”</blockquote><cite>— Bhagavad Gita, 4.34 (adapted translation)</cite></aside>
+ <aside class="quote-panel" aria-label="Inspirational quote"><blockquote>“Learn through humble inquiry, sincere questioning and service.”</blockquote><cite>— Inspired by the Bhagavad Gita, 4.34</cite></aside>
  <section class="about" id="about" aria-labelledby="about-title">
   <div><h2 id="about-title">Learning should lead to building.</h2><p>This is a space for practical, experience-led learning — helping students and aspiring developers understand not just what to learn, but how to put that knowledge to use.</p></div>
   <div class="about-note">The focus is simple: build strong foundations, learn by doing, ask questions, make mistakes, and grow through real projects.</div>
