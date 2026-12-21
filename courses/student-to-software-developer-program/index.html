@@ -77,11 +77,28 @@ dialog::backdrop{background:#06152fb8;backdrop-filter:blur(4px)}
 
 .modal-group li.important-note{color:var(--ink);font-weight:750;list-style:none;position:relative;padding-left:2px}
 .modal-group li.important-note::before{content:"★";position:absolute;left:-18px;top:0;color:#c62828;font-size:.82em}
- .course-nav{display:flex;align-items:center;gap:20px}.course-nav a{font-size:.82rem;font-weight:800;color:var(--blue);text-decoration:none}.mentor-roster{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:0}.mentor-person,.mentor-coming{min-width:0;display:flex;align-items:center;gap:18px;padding:19px;border:1px solid #dce7f7;border-radius:20px;background:#fff}.mentor-person .profile-photo{width:112px;height:112px;flex:0 0 112px;border-radius:17px}.mentor-person h2,.mentor-coming h2{margin:5px 0 8px;font-size:1.25rem}.mentor-person p,.mentor-coming p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.6}.mentor-profile-link{display:inline-block;margin-top:10px;color:var(--blue);font-weight:850;text-decoration:none;font-size:.86rem}.mentor-coming{background:#f8faff;border-style:dashed}.mentor-coming-mark{flex:0 0 48px;width:48px;height:48px;border-radius:15px;background:#e7f0ff;color:var(--blue);display:grid;place-items:center;font-size:1.8rem}@media(max-width:850px){.mentor-roster{grid-template-columns:1fr}}@media(max-width:520px){.course-nav{gap:9px}.course-nav .mentor{display:none}.mentor-person,.mentor-coming{padding:15px;gap:13px}.mentor-person .profile-photo{width:84px;height:84px;flex-basis:84px}}</style>
+ .course-nav{display:flex;align-items:center;gap:20px}.course-nav a{font-size:.82rem;font-weight:800;color:var(--blue);text-decoration:none}.mentor-roster{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:0}.mentor-person,.mentor-coming{min-width:0;display:flex;align-items:center;gap:18px;padding:19px;border:1px solid #dce7f7;border-radius:20px;background:#fff}.mentor-person .profile-photo{width:112px;height:112px;flex:0 0 112px;border-radius:17px}.mentor-person h2,.mentor-coming h2{margin:5px 0 8px;font-size:1.25rem}.mentor-person p,.mentor-coming p{margin:0;color:var(--muted);font-size:.86rem;line-height:1.6}.mentor-profile-link{display:inline-block;margin-top:10px;color:var(--blue);font-weight:850;text-decoration:none;font-size:.86rem}.mentor-coming{background:#f8faff;border-style:dashed}.mentor-coming-mark{flex:0 0 48px;width:48px;height:48px;border-radius:15px;background:#e7f0ff;color:var(--blue);display:grid;place-items:center;font-size:1.8rem}@media(max-width:850px){.mentor-roster{grid-template-columns:1fr}}@media(max-width:520px){.course-nav{gap:9px}.course-nav .mentor{display:none}.mentor-person,.mentor-coming{padding:15px;gap:13px}.mentor-person .profile-photo{width:84px;height:84px;flex-basis:84px}}/* Shared site navigation */
+.site-header{width:100%;background:var(--navy);color:#fff}
+.site-header .nav{width:100%;max-width:1160px;margin:0 auto;padding:16px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.site-header .brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:950;letter-spacing:.02em;white-space:nowrap}
+.site-header .brand-mark{width:38px;height:38px;flex:0 0 38px;border-radius:12px;background:var(--yellow);color:var(--navy);display:grid;place-items:center;font-size:1.05rem;letter-spacing:0}
+.site-header .nav-links{display:flex;align-items:center;justify-content:flex-end;gap:24px}
+.site-header .nav-links a{color:#e5eeff;text-decoration:none;font-size:.9rem;font-weight:750;white-space:nowrap}
+.site-header .nav-links a:hover{color:var(--yellow)}
+.site-header .nav-links .nav-cta{background:var(--yellow);color:var(--navy);padding:10px 15px;border-radius:11px}
+@media(max-width:650px){.site-header .nav{padding:13px 16px;gap:12px}.site-header .brand{font-size:.82rem;gap:8px}.site-header .brand-mark{width:34px;height:34px;flex-basis:34px}.site-header .nav-links{gap:12px}.site-header .nav-links a{font-size:.76rem}.site-header .nav-links .nav-cta{display:none}}
+@media(max-width:390px){.site-header .nav{align-items:flex-start;flex-direction:column}.site-header .nav-links{width:100%;justify-content:flex-start}}
+</style>
 </head>
 <body>
+<header class="site-header">
+ <nav class="nav" aria-label="Main navigation">
+  <a class="brand" href="/"><span class="brand-mark">V</span><span>LEARN. BUILD. GROW.</span></a>
+  <div class="nav-links"><a href="/#courses">Courses</a><a href="/mentors/">Our Learning Team</a><a class="nav-cta" href="/#courses">Explore courses</a></div>
+ </nav>
+</header>
 <main class="wrap"><article class="poster">
-<header><div class="brand"><a href="/" style="color:inherit;text-decoration:none">← ALL COURSES</a><span aria-hidden="true"> · </span><span class="mark">S2S</span> A LEARNING JOURNEY</div><nav class="course-nav"><a href="/mentors/">Our Learning Team</a><span class="mentor">MENTOR-LED • HANDS-ON LEARNING</span></nav></header>
+
 <div class="hero">
 <div><span class="eyebrow">Your first step into tech</span><h1>Student to<br><span>Software Developer</span></h1><div class="tagline">Learn <b>•</b> Build <b>•</b> Grow</div>
 <p class="intro">A guided, practical journey to understand how software is built — from programming fundamentals to creating and deploying a working web application.</p>
