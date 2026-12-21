@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="en">
 <head>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+<meta name="theme-color" content="#091b3a">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#091b3a">
@@ -88,12 +94,14 @@ dialog::backdrop{background:#06152fb8;backdrop-filter:blur(4px)}
 .site-header .nav-links .nav-cta{background:var(--yellow);color:var(--navy);padding:10px 15px;border-radius:11px}
 @media(max-width:650px){.site-header .nav{padding:13px 16px;gap:12px}.site-header .brand{font-size:.82rem;gap:8px}.site-header .brand-mark{width:34px;height:34px;flex-basis:34px}.site-header .nav-links{gap:12px}.site-header .nav-links a{font-size:.76rem}.site-header .nav-links .nav-cta{display:none}}
 @media(max-width:390px){.site-header .nav{align-items:flex-start;flex-direction:column}.site-header .nav-links{width:100%;justify-content:flex-start}}
+.site-header .brand-logo{width:38px;height:38px;flex:0 0 38px;object-fit:contain;display:block}
+@media(max-width:650px){.site-header .brand-logo{width:34px;height:34px;flex-basis:34px}}
 </style>
 </head>
 <body>
 <header class="site-header">
  <nav class="nav" aria-label="Main navigation">
-  <a class="brand" href="/"><span class="brand-mark">V</span><span>LEARN. BUILD. GROW.</span></a>
+  <a class="brand" href="/"><img class="brand-logo" src="/logo.png" alt=""><span>LEARN. BUILD. GROW.</span></a>
   <div class="nav-links"><a href="/courses/">Courses</a><a href="/library/">Learning Library</a><a href="/mentors/">Our Learning Team</a><a class="nav-cta" href="/courses/">Explore courses</a></div>
  </nav>
 </header>
